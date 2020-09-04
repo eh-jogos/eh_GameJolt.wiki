@@ -6,7 +6,8 @@ Inherits: Node > Object
 ## Properties Description  
 
 - bool **is_logged_in**  
- public variables - order: export > normal var > onready 
+<table><tbody>  
+</tbody></table> public variables - order: export > normal var > onready 
   
 ```gdscript  
 var is_logged_in: bool  

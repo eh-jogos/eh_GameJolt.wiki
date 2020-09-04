@@ -6,15 +6,17 @@ Inherits: Resource > Reference > Object
 ## Properties Description  
 
 - String **username**  
-_Default_ | ``  
-  
+<table><tbody>  
+<tr> <th>_Default_</th> <th>``</th> </tr>  
+</tbody></table>  
 ```gdscript  
 export var username: String = ""  
 ```  
 ---------
 - String **user_game_token**  
-_Default_ | ``  
-  
+<table><tbody>  
+<tr> <th>_Default_</th> <th>``</th> </tr>  
+</tbody></table>  
 ```gdscript  
 export var user_game_token: String = ""  
 ```  
