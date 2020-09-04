@@ -12,8 +12,8 @@ Inherited by: eh_GJUsersAuthRequest, eh_GJUsersFetchRequest
 ## Properties Description  
 
 - String **game_id**  
-| _Default_ | `joaozinho` |  
-| _Getter_ | get_game_id |  
+_Default_ | `joaozinho`  
+_Getter_ | get_game_id  
  The game_id in Gamejolt. Should be set in the "GameJolt" Tab that appears in Project Settings
  after enabling the plugin.
   
@@ -22,7 +22,7 @@ var game_id: String = "joaozinho"
 ```  
 ---------
 - String **private_key**  
-| _Setter_ | set_private_key |  
+_Setter_ | set_private_key  
  The game's private_key in Gamejolt. Should be set in the "GameJolt" Tab that appears in Project 
  Settings after enabling the plugin.
   
