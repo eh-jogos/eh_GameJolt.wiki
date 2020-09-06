@@ -1,4 +1,4 @@
-Inherits: Resource > Reference > Object  
+**Inherits:** _Resource > Reference > Object_  
 # eh_GJUsersAuthData  
 
 ## Description  

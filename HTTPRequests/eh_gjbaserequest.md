@@ -1,5 +1,5 @@
-Inherits: HTTPRequest > Node > Object  
-Inherited by: eh_GJUsersAuthRequest, eh_GJUsersFetchRequest  
+**Inherits:** _HTTPRequest > Node > Object_  
+**Inherited by:** _eh_GJUsersAuthRequest, eh_GJUsersFetchRequest_  
 
 # eh_GJBaseRequest  
 
@@ -11,6 +11,15 @@ Inherited by: eh_GJUsersAuthRequest, eh_GJUsersFetchRequest
 
 ## Properties Description  
 
+- int **test_int**  
+<table><tbody>  
+<tr> <th>_Default_</th> <th>`1`</th> </tr>  
+</tbody></table> Test variable to test doc hugo export
+  
+```gdscript  
+var test_int: int = 1  
+```  
+---------
 - String **game_id**  
 <table><tbody>  
 <tr> <th>_Default_</th> <th>`joaozinho`</th> </tr>  

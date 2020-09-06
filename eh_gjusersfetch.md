@@ -1,4 +1,4 @@
-Inherits: Node > Object  
+**Inherits:** _Node > Object_  
 # eh_GJUsersFetch  
 
 ## Description  

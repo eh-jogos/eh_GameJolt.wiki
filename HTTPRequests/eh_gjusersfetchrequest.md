@@ -1,4 +1,4 @@
-Inherits: eh_GJBaseRequest > HTTPRequest > Node > Object  
+**Inherits:** _eh_GJBaseRequest > HTTPRequest > Node > Object_  
 # eh_GJUsersFetchRequest  
 
 ## Description  
