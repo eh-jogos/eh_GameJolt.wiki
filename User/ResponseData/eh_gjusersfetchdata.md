@@ -7,87 +7,45 @@
 
 ## Properties Description  
 
-- bool **success**  
+- ### **bool** success  
   
-```gdscript  
-var success: bool  
-```  
 ---------
-- String **message**  
+- ### **String** message  
   
-```gdscript  
-var message: String  
-```  
 ---------
-- int **id**  
+- ### **int** id  
   
-```gdscript  
-var id: int  
-```  
 ---------
-- int **type**  
+- ### **int** type  
   
-```gdscript  
-var type: int  
-```  
 ---------
-- String **username**  
+- ### **String** username  
   
-```gdscript  
-var username: String  
-```  
 ---------
-- String **avatar_url**  
+- ### **String** avatar_url  
   
-```gdscript  
-var avatar_url: String  
-```  
 ---------
-- String **signed_up**  
+- ### **String** signed_up  
   
-```gdscript  
-var signed_up: String  
-```  
 ---------
-- int **signed_up_timestamp**  
+- ### **int** signed_up_timestamp  
   
-```gdscript  
-var signed_up_timestamp: int  
-```  
 ---------
-- String **last_logged_in**  
+- ### **String** last_logged_in  
   
-```gdscript  
-var last_logged_in: String  
-```  
 ---------
-- int **last_logged_in_timestamp**  
+- ### **int** last_logged_in_timestamp  
   
-```gdscript  
-var last_logged_in_timestamp: int  
-```  
 ---------
-- int **status**  
+- ### **int** status  
   
-```gdscript  
-var status: int  
-```  
 ---------
-- String **developer_name**  
+- ### **String** developer_name  
   
-```gdscript  
-var developer_name: String  
-```  
 ---------
-- String **developer_website**  
+- ### **String** developer_website  
   
-```gdscript  
-var developer_website: String  
-```  
 ---------
-- String **developer_description**  
+- ### **String** developer_description  
   
-```gdscript  
-var developer_description: String  
-```  
 ---------

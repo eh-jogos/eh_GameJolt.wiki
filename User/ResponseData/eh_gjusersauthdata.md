@@ -7,15 +7,9 @@
 
 ## Properties Description  
 
-- bool **success**  
+- ### **bool** success  
   
-```gdscript  
-var success: bool  
-```  
 ---------
-- String **message**  
+- ### **String** message  
   
-```gdscript  
-var message: String  
-```  
 ---------
