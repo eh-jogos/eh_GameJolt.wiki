@@ -1,4 +1,4 @@
-**Inherits:** _Resource > Reference > Object_  
+**Inherits:** _[Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) > [Reference](https://docs.godotengine.org/en/stable/classes/class_reference.html) > [Object](https://docs.godotengine.org/en/stable/classes/class_object.html)_  
 # eh_GJGameCredentials  
 
 ## Description  

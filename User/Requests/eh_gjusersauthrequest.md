@@ -1,4 +1,4 @@
-**Inherits:** _eh_GJBaseRequest > HTTPRequest > Node > Object_  
+**Inherits:** _[eh_GJBaseRequest](eh_gjbaserequest) > [HTTPRequest](https://docs.godotengine.org/en/stable/classes/class_httprequest.html) > [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) > [Object](https://docs.godotengine.org/en/stable/classes/class_object.html)_  
 # eh_GJUsersAuthRequest  
 
 ## Description  
