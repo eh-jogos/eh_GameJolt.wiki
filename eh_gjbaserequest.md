@@ -9,13 +9,13 @@
 
 ## Properties Description  
 
-- ### **int** test_int  
+- ### _int_ test_int  
 <table><tbody>  
 <tr> <th>_Default_</th> <th>`1`</th> </tr>  
 </tbody></table> Test variable to test doc hugo export
   
 ---------
-- ### **String** game_id  
+- ### _String_ game_id  
 <table><tbody>  
 <tr> <th>_Default_</th> <th>`joaozinho`</th> </tr>  
 <tr> <th>_Getter_</th> <th>get_game_id</th> </tr>  
@@ -23,19 +23,19 @@
  after enabling the plugin.
   
 ---------
-- ### **String** private_key  
+- ### _String_ private_key  
 <table><tbody>  
 <tr> <th>_Setter_</th> <th>set_private_key</th> </tr>  
 </tbody></table> The game's private_key in Gamejolt. Should be set in the "GameJolt" Tab that appears in Project 
  Settings after enabling the plugin.
   
 ---------
-- ### **String** username  
+- ### _String_ username  
  The player's username. Will be aquired automatically if the game was downloaded through GameJolt's
  client. Otherwise, will be set by a login screen, but player only needs to login once.
   
 ---------
-- ### **String** user_token  
+- ### _String_ user_token  
  The player's game_token. Will be aquired automatically if the game was downloaded through 
  GameJolt's client. Otherwise, will be set by a login screen, but player only needs to login once.
   

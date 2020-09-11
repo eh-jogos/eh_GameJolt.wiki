@@ -7,9 +7,9 @@
 
 ## Properties Description  
 
-- ### **bool** success  
+- ### _bool_ success  
   
 ---------
-- ### **String** message  
+- ### _String_ message  
   
 ---------

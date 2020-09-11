@@ -7,45 +7,45 @@
 
 ## Properties Description  
 
-- ### **bool** success  
+- ### _bool_ success  
   
 ---------
-- ### **String** message  
+- ### _String_ message  
   
 ---------
-- ### **int** id  
+- ### _int_ id  
   
 ---------
-- ### **int** type  
+- ### _int_ type  
   
 ---------
-- ### **String** username  
+- ### _String_ username  
   
 ---------
-- ### **String** avatar_url  
+- ### _String_ avatar_url  
   
 ---------
-- ### **String** signed_up  
+- ### _String_ signed_up  
   
 ---------
-- ### **int** signed_up_timestamp  
+- ### _int_ signed_up_timestamp  
   
 ---------
-- ### **String** last_logged_in  
+- ### _String_ last_logged_in  
   
 ---------
-- ### **int** last_logged_in_timestamp  
+- ### _int_ last_logged_in_timestamp  
   
 ---------
-- ### **int** status  
+- ### _int_ status  
   
 ---------
-- ### **String** developer_name  
+- ### _String_ developer_name  
   
 ---------
-- ### **String** developer_website  
+- ### _String_ developer_website  
   
 ---------
-- ### **String** developer_description  
+- ### _String_ developer_description  
   
 ---------

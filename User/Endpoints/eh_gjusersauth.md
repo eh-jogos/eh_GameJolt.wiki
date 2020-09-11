@@ -6,7 +6,7 @@
 
 ## Properties Description  
 
-- ### **bool** is_logged_in  
+- ### _bool_ is_logged_in  
  public variables - order: export > normal var > onready 
   
 ---------

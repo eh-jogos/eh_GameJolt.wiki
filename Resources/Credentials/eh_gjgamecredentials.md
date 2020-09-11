@@ -7,12 +7,12 @@
 
 ## Properties Description  
 
-- ### **String** game_id  
+- ### _String_ game_id  
 <table><tbody>  
 <tr> <th>_Default_</th> <th>``</th> </tr>  
 </tbody></table>  
 ---------
-- ### **String** private_key  
+- ### _String_ private_key  
 <table><tbody>  
 <tr> <th>_Default_</th> <th>``</th> </tr>  
 </tbody></table>  

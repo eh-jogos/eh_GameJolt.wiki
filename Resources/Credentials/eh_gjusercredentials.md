@@ -7,12 +7,12 @@
 
 ## Properties Description  
 
-- ### **String** username  
+- ### _String_ username  
 <table><tbody>  
 <tr> <th>_Default_</th> <th>``</th> </tr>  
 </tbody></table>  
 ---------
-- ### **String** user_game_token  
+- ### _String_ user_game_token  
 <table><tbody>  
 <tr> <th>_Default_</th> <th>``</th> </tr>  
 </tbody></table>  
