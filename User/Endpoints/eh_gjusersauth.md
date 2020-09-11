@@ -2,6 +2,7 @@
 # eh_GJUsersAuth  
 
 ## Description  
+ Class to Manage Requests to the `users/auth` endpoint.
 
 ## Properties Description  
 

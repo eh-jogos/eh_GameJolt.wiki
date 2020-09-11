@@ -6,8 +6,6 @@
 ## Description  
  This Class is not to be used directly, rather it is the base class for all of GameJolt's 
  Endpoint Requests. This will contain the base to build urls and manage responses
- @category: HTTPRequests
- @tags: abstract
 
 ## Properties Description  
 

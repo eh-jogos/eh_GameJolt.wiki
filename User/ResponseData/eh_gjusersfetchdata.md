@@ -2,6 +2,8 @@
 # eh_GJUsersFetchData  
 
 ## Description  
+ Data Struct that describes the user_response from `/users/` endpoint
+ Documentation for member variables at https://gamejolt.com/game-api/doc/users/fetch
 
 ## Properties Description  
 
