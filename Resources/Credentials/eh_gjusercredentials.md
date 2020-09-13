@@ -5,15 +5,21 @@
  Just a basic struct to hold user credentials information and be able to save it in disk 
  as a Resource
 
-## Properties Description  
+## Properties Descriptions 
 
-- ### _String_ username  
+### username 
+- _[String](https://docs.godotengine.org/en/stable/classes/class_string.html)_ **username**  
+
 <table><tbody>  
 <tr> <th>_Default_</th> <th>``</th> </tr>  
 </tbody></table>  
 ---------
-- ### _String_ user_game_token  
+### user_game_token 
+- _[String](https://docs.godotengine.org/en/stable/classes/class_string.html)_ **user_game_token**  
+
 <table><tbody>  
 <tr> <th>_Default_</th> <th>``</th> </tr>  
 </tbody></table>  
 ---------
+## Method Descriptions  
+

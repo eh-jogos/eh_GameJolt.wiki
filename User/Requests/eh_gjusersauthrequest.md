@@ -11,5 +11,13 @@
  If the request fails, the signal [gj_request_failed](eh_gjbaserequest#gj_request_failed) will be emitted with an 
  error dict as its parameter.
 
-## Properties Description  
+## Properties Descriptions 
 
+## Method Descriptions  
+
+### auth_user_credentials 
+- _[int](https://docs.godotengine.org/en/stable/classes/class_int.html)_ **auth_user_credentials**([String](https://docs.godotengine.org/en/stable/classes/class_string.html) p_username, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) p_user_token) 
+
+ Builds url and send request to the auth Endpoint. Return an int which is the request error code.
+  
+---------

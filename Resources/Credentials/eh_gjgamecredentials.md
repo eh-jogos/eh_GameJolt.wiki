@@ -5,15 +5,21 @@
  Just a basic struct to hold game credentials information and be able to save it in disk 
  as a Resource
 
-## Properties Description  
+## Properties Descriptions 
 
-- ### _String_ game_id  
+### game_id 
+- _[String](https://docs.godotengine.org/en/stable/classes/class_string.html)_ **game_id**  
+
 <table><tbody>  
 <tr> <th>_Default_</th> <th>``</th> </tr>  
 </tbody></table>  
 ---------
-- ### _String_ private_key  
+### private_key 
+- _[String](https://docs.godotengine.org/en/stable/classes/class_string.html)_ **private_key**  
+
 <table><tbody>  
 <tr> <th>_Default_</th> <th>``</th> </tr>  
 </tbody></table>  
 ---------
+## Method Descriptions  
+

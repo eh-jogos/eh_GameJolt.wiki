@@ -5,11 +5,17 @@
  Data Struct that describes the response from `/users/auth/` endpoint
  Documentation for member variables at https://gamejolt.com/game-api/doc/users/auth/
 
-## Properties Description  
+## Properties Descriptions 
 
-- ### _bool_ success  
+### success 
+- _[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)_ **success**  
+
   
 ---------
-- ### _String_ message  
+### message 
+- _[String](https://docs.godotengine.org/en/stable/classes/class_string.html)_ **message**  
+
   
 ---------
+## Method Descriptions  
+
