@@ -1,8 +1,6 @@
 **Inherits:** _[HTTPRequest](https://docs.godotengine.org/en/stable/classes/class_httprequest.html) > [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) > [Object](https://docs.godotengine.org/en/stable/classes/class_object.html)_  
 **Inherited by:** _[eh_GJUsersAuthRequest](eh_gjusersauthrequest), [eh_GJUsersFetchRequest](eh_gjusersfetchrequest)_  
   
-# eh_GJBaseRequest  
-  
 ## Description  
  This Class is not to be used directly, rather it is the base class for all of GameJolt's 
  Endpoint Requests. This will contain the base to build urls and manage responses
@@ -16,6 +14,13 @@
 | [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [private_key](eh_gjbaserequest#private_key) | Null |  
 | [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [username](eh_gjbaserequest#username) | Null |  
 | [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [user_token](eh_gjbaserequest#user_token) | Null |  
+  
+## Methods 
+  
+| return type | method signature |  
+| ----------- | ---------------- |  
+| [null](https://docs.godotengine.org/en/stable/classes/class_null.html) | **[set_private_key](eh_gjbaserequest#set_private_key)**([String](https://docs.godotengine.org/en/stable/classes/class_string.html) value) |  
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | **[get_game_id](eh_gjbaserequest#get_game_id)**() |  
   
 ## Properties Descriptions  
   

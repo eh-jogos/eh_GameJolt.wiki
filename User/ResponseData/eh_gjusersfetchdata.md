@@ -1,6 +1,4 @@
 **Inherits:** _[Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) > [Reference](https://docs.godotengine.org/en/stable/classes/class_reference.html) > [Object](https://docs.godotengine.org/en/stable/classes/class_object.html)_  
-# eh_GJUsersFetchData  
-  
 ## Description  
  Data Struct that describes the user_response from `/users/` endpoint
  Documentation for member variables at https://gamejolt.com/game-api/doc/users/fetch
@@ -96,5 +94,3 @@
   
   
 ---------
-## Method Descriptions  
-  

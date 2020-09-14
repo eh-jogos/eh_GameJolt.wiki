@@ -1,16 +1,14 @@
 **Inherits:** _[Node](https://docs.godotengine.org/en/stable/classes/class_node.html) > [Object](https://docs.godotengine.org/en/stable/classes/class_object.html)_  
-# eh_GJUsersFetch  
-  
 ## Description  
  Class to Manage Requests to the `users` endpoint.
   
-## Properties 
   
-| type | property | default value |  
-| ---- | -------- | ------------- |  
+## Methods 
   
-## Properties Descriptions  
-  
+| return type | method signature |  
+| ----------- | ---------------- |  
+| [null](https://docs.godotengine.org/en/stable/classes/class_null.html) | **[request_user](eh_gjusersfetch#request_user)**([String](https://docs.godotengine.org/en/stable/classes/class_string.html) p_username, [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) is_user_id) |  
+| [null](https://docs.godotengine.org/en/stable/classes/class_null.html) | **[request_users](eh_gjusersfetch#request_users)**([Array](https://docs.godotengine.org/en/stable/classes/class_array.html) p_user_ids) |  
 ## Method Descriptions  
   
 ### request_user 

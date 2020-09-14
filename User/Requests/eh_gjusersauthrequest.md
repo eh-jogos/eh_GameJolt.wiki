@@ -1,6 +1,4 @@
 **Inherits:** _[eh_GJBaseRequest](eh_gjbaserequest) > [HTTPRequest](https://docs.godotengine.org/en/stable/classes/class_httprequest.html) > [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) > [Object](https://docs.godotengine.org/en/stable/classes/class_object.html)_  
-# eh_GJUsersAuthRequest  
-  
 ## Description  
  This class decribes the [Auth api endpoint](https://gamejolt.com/game-api/doc/users/auth).
  It's response is modeled in the custom resource of [eh_GJUsersAuthData](eh_gjusersauthdata)
@@ -11,13 +9,12 @@
  If the request fails, the signal [gj_request_failed](eh_gjbaserequest#gj_request_failed) will be emitted with an 
  error dict as its parameter.
   
-## Properties 
   
-| type | property | default value |  
-| ---- | -------- | ------------- |  
+## Methods 
   
-## Properties Descriptions  
-  
+| return type | method signature |  
+| ----------- | ---------------- |  
+| [int](https://docs.godotengine.org/en/stable/classes/class_int.html) | **[auth_user_credentials](eh_gjusersauthrequest#auth_user_credentials)**([String](https://docs.godotengine.org/en/stable/classes/class_string.html) p_username, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) p_user_token) |  
 ## Method Descriptions  
   
 ### auth_user_credentials 

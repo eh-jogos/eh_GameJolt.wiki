@@ -1,6 +1,4 @@
 **Inherits:** _[Node](https://docs.godotengine.org/en/stable/classes/class_node.html) > [Object](https://docs.godotengine.org/en/stable/classes/class_object.html)_  
-# eh_GJUsersAuth  
-  
 ## Description  
  Class to Manage Requests to the `users/auth` endpoint.
   
@@ -9,6 +7,16 @@
 | type | property | default value |  
 | ---- | -------- | ------------- |  
 | [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) | [is_logged_in](eh_gjusersauth#is_logged_in) | Null |  
+  
+## Methods 
+  
+| return type | method signature |  
+| ----------- | ---------------- |  
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | **[get_player_username](eh_gjusersauth#get_player_username)**() |  
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | **[get_player_user_token](eh_gjusersauth#get_player_user_token)**() |  
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) | **[has_player_credentials](eh_gjusersauth#has_player_credentials)**() |  
+| [null](https://docs.godotengine.org/en/stable/classes/class_null.html) | **[self_login](eh_gjusersauth#self_login)**([String](https://docs.godotengine.org/en/stable/classes/class_string.html) p_username, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) p_user_token) |  
+| [null](https://docs.godotengine.org/en/stable/classes/class_null.html) | **[request](eh_gjusersauth#request)**([String](https://docs.godotengine.org/en/stable/classes/class_string.html) p_username, [String](https://docs.godotengine.org/en/stable/classes/class_string.html) p_user_token) |  
   
 ## Properties Descriptions  
   
