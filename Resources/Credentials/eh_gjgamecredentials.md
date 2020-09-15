@@ -1,7 +1,7 @@
 **Inherits:** _[Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) > [Reference](https://docs.godotengine.org/en/stable/classes/class_reference.html) > [Object](https://docs.godotengine.org/en/stable/classes/class_object.html)_  
 ## Description  
  Just a basic struct to hold game credentials information and be able to save it in disk 
- as a Resource
+ as a Resource.
   
 ## Properties 
   
@@ -17,12 +17,15 @@
   
 <table><tbody>  
 <tr> <th>_Default_</th> <th>``</th> </tr>  
-</tbody></table>  
+</tbody></table> Your game id.
+  
 ---------
 ### private_key 
 - _[String](https://docs.godotengine.org/en/stable/classes/class_string.html)_ **private_key**  
   
 <table><tbody>  
 <tr> <th>_Default_</th> <th>``</th> </tr>  
-</tbody></table>  
+</tbody></table> Your private key. This addon already comes with .gitignore configured so that this file will never
+ be pushed to the repository, but be carefull not to share it.
+  
 ---------
