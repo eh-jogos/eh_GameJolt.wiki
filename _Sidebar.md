@@ -1,5 +1,8 @@
-- [Home](Home)  
+[Home](Home)  
   
+[Documentation Site](https://eh-jogos.github.io/eh_GameJolt/)  
+  
+**Quick Reference**  
 - [eh_GJBaseRequest](eh_GJBaseRequest)  
 - **User**  
   - [eh_GJUsersAuth](eh_GJUsersAuth)  
