@@ -4,6 +4,10 @@
   
 **Quick Reference**  
 - [eh_GJBaseRequest](eh_GJBaseRequest)  
+- **Resources**  
+  - **Credentials**  
+    - [eh_GJGameCredentials](eh_GJGameCredentials)  
+    - [eh_GJUserCredentials](eh_GJUserCredentials)  
 - **User**  
   - [eh_GJUsersAuth](eh_GJUsersAuth)  
   - [eh_GJUsersFetch](eh_GJUsersFetch)  
@@ -13,7 +17,3 @@
   - **ResponseData**  
     - [eh_GJUsersAuthData](eh_GJUsersAuthData)  
     - [eh_GJUsersFetchData](eh_GJUsersFetchData)  
-- **Resources**  
-  - **Credentials**  
-    - [eh_GJGameCredentials](eh_GJGameCredentials)  
-    - [eh_GJUserCredentials](eh_GJUserCredentials)  
