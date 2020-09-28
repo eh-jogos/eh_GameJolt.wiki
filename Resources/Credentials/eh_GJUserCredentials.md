@@ -7,8 +7,8 @@
   
 | type | property | default value |  
 | ---- | -------- | ------------- |  
-| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [username](eh_gjusercredentials#username) |  |  
-| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [user_game_token](eh_gjusercredentials#user_game_token) |  |  
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [username](eh_gjusercredentials#username) | `""` |  
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [user_game_token](eh_gjusercredentials#user_game_token) | `""` |  
   
 ## Properties Descriptions  
   

@@ -9,10 +9,10 @@
   
 | type | property | default value |  
 | ---- | -------- | ------------- |  
-| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [game_id](eh_gjbaserequest#game_id) | Null |  
-| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [private_key](eh_gjbaserequest#private_key) | Null |  
-| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [username](eh_gjbaserequest#username) | Null |  
-| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [user_token](eh_gjbaserequest#user_token) | Null |  
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [game_id](eh_gjbaserequest#game_id) | `Null` |  
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [private_key](eh_gjbaserequest#private_key) | `Null` |  
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [username](eh_gjbaserequest#username) | `Null` |  
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [user_token](eh_gjbaserequest#user_token) | `Null` |  
   
 ## Signals  
   
@@ -24,10 +24,10 @@
   
 ## Constants  
   
-- **API_VERSION = v1_2** --- API version to use. Will be added to base url to build request urls. 
-- **USER_CREDENTIALS_PATH = res://addons/eh_jogos_game_jolt_api/gj_user_credentials.res** --- Path where user credentials are saved as a binary file custom resource. 
-- **API_URL = https://api.gamejolt.com/api/game/** --- Base url for api calls. 
 - **GAME_CREDENTIALS = res://addons/eh_jogos_game_jolt_api/gj_game_credentials.res** --- Path where game credentials are saved as a binary file custom resource. 
+- **API_VERSION = v1_2** --- API version to use. Will be added to base url to build request urls. 
+- **API_URL = https://api.gamejolt.com/api/game/** --- Base url for api calls. 
+- **USER_CREDENTIALS_PATH = res://addons/eh_jogos_game_jolt_api/gj_user_credentials.res** --- Path where user credentials are saved as a binary file custom resource. 
 - **API_GAME_ID_PARAMETER = ?game_id=** --- Game Parameter string that will be added to all request urls. 
   
 ## Properties Descriptions  

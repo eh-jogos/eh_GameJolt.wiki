@@ -10,7 +10,7 @@
   
 | type | property | default value |  
 | ---- | -------- | ------------- |  
-| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) | [is_logged_in](eh_gjusersauth#is_logged_in) | Null |  
+| [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html) | [is_logged_in](eh_gjusersauth#is_logged_in) | `False` |  
   
 ## Methods 
   
@@ -46,7 +46,9 @@
 ### is_logged_in 
 - _[bool](https://docs.godotengine.org/en/stable/classes/class_bool.html)_ **is_logged_in**  
   
- Flag to tell if player credentials has been successfully checked and logged in.
+<table><tbody>  
+<tr> <th>_Default_</th> <th>`False`</th> </tr>  
+</tbody></table> Flag to tell if player credentials has been successfully checked and logged in.
   
 ---------
 ## Method Descriptions  

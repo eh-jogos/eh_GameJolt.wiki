@@ -7,8 +7,8 @@
   
 | type | property | default value |  
 | ---- | -------- | ------------- |  
-| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [game_id](eh_gjgamecredentials#game_id) |  |  
-| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [private_key](eh_gjgamecredentials#private_key) |  |  
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [game_id](eh_gjgamecredentials#game_id) | `""` |  
+| [String](https://docs.godotengine.org/en/stable/classes/class_string.html) | [private_key](eh_gjgamecredentials#private_key) | `""` |  
   
 ## Properties Descriptions  
   
